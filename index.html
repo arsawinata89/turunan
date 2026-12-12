@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TurunanKu — Belajar Interaktif Turunan (Diferensial)</title>
+  <meta name="description" content="Aplikasi web interaktif untuk belajar materi Turunan (Diferensial) Matematika dari dasar hingga penerapan dengan visualisasi grafik, kalkulator turunan, dan latihan soal." />
+
+  <!-- Font ramah baca -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- KaTeX untuk tampilan rumus matematika yang tajam -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous" />
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+  <!-- math.js untuk turunan simbolik, penyederhanaan, dan evaluasi fungsi -->
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjs@13.2.0/lib/browser/math.min.js" crossorigin="anonymous"></script>
+
+  <!-- Stylesheet utama -->
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Overlay untuk sidebar mobile -->
+    <div id="sidebar-overlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+    <!-- Sidebar Navigasi -->
+    <aside id="sidebar" class="sidebar" aria-label="Navigasi utama">
+      <div class="sidebar-header">
+        <a href="#beranda" class="brand" id="brand-link">
+          <span class="brand-icon" aria-hidden="true">f'</span>
+          <div class="brand-text">
+            <span class="brand-name">TurunanKu</span>
+            <span class="brand-sub">Belajar Diferensial</span>
+          </div>
+        </a>
+        <button id="close-sidebar-btn" class="icon-btn mobile-only" aria-label="Tutup menu navigasi">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div id="sidebar-content" class="sidebar-content">
+        <!-- Diisi secara dinamis oleh js/components/sidebar.js -->
+      </div>
+    </aside>
+
+    <!-- Area Konten Utama -->
+    <div class="main-wrapper">
+      <!-- Header Atas -->
+      <header class="topbar no-print">
+        <div class="topbar-left">
+          <button id="open-sidebar-btn" class="icon-btn mobile-only" aria-label="Buka menu navigasi">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div id="topbar-breadcrumb" class="topbar-breadcrumb">Beranda</div>
+        </div>
+        <div class="topbar-actions">
+          <a href="#kalkulator" class="topbar-chip" title="Kalkulator Turunan">
+            <span aria-hidden="true">🧮</span>
+            <span class="hide-xs">Kalkulator</span>
+          </a>
+          <a href="#visualisasi" class="topbar-chip" title="Visualisasi Interaktif">
+            <span aria-hidden="true">📈</span>
+            <span class="hide-xs">Grafik</span>
+          </a>
+          <button id="theme-toggle-btn" class="icon-btn" aria-label="Ubah tema gelap atau terang" title="Ubah mode gelap/terang">
+            <span id="theme-icon" aria-hidden="true">🌙</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Konten Halaman Aktif -->
+      <main id="app-main" class="main-content" tabindex="-1">
+        <div class="loading-state">
+          <div class="spinner"></div>
+          <p>Memuat aplikasi TurunanKu...</p>
+        </div>
+      </main>
+
+      <footer class="app-footer no-print">
+        <p><strong>TurunanKu</strong> — Media Belajar Interaktif Turunan (Diferensial) untuk SMA/SMK &amp; Mahasiswa Tingkat Awal.</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast Notifikasi Ringan -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <!-- Modul Aplikasi (Modular & Komponen Terpisah) -->
+  <script defer src="js/state.js"></script>
+  <script defer src="js/math-utils.js"></script>
+  <script defer src="js/data/chapters-meta.js"></script>
+  <script defer src="js/data/chapters-1-5.js"></script>
+  <script defer src="js/data/questions-fallback.js"></script>
+  <script defer src="js/data/question-loader.js"></script>
+  <script defer src="js/components/sidebar.js"></script>
+  <script defer src="js/components/visualizer.js"></script>
+  <script defer src="js/components/home.js"></script>
+  <script defer src="js/components/chapter-view.js"></script>
+  <script defer src="js/components/practice.js"></script>
+  <script defer src="js/components/quiz.js"></script>
+  <script defer src="js/components/calculator.js"></script>
+  <script defer src="js/components/cheatsheet.js"></script>
+  <script defer src="js/components/progress-board.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>
