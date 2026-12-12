@@ -1,0 +1,165 @@
+{
+  "chapterId": 2,
+  "chapterTitle": "Bab 2: Definisi Turunan (dari Limit)",
+  "questions": [
+    {
+      "id": "b2-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Rumus definisi turunan pertama $f'(x)$ menggunakan limit yang benar adalah...",
+      "options": [
+        "$\\lim_{h \\to 0} \\dfrac{f(x + h) + f(x)}{h}$",
+        "$\\lim_{h \\to 0} \\dfrac{f(x + h) - f(x)}{h}$",
+        "$\\lim_{h \\to 0} \\dfrac{f(x) - f(h)}{x - h}$",
+        "$\\lim_{x \\to 0} \\dfrac{f(x + h) - f(x)}{x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunan adalah limit dari selisih nilai fungsi dibagi perubahan $h$ saat $h$ mendekati $0$."
+      ],
+      "explanation": "Definisi formal turunan pertama fungsi $f$ di $x$ adalah $$f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h}.$$"
+    },
+    {
+      "id": "b2-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Jika $f(x) = 7$ untuk setiap $x$, maka nilai $f(x + h) - f(x)$ adalah...",
+      "options": ["$h$", "$7h$", "$7$", "$0$"],
+      "answerIndex": 3,
+      "hints": [
+        "Fungsi konstan selalu menghasilkan nilai $7$ berapa pun inputnya, jadi $f(x + h) = 7$ juga."
+      ],
+      "explanation": "Karena $f(x + h) = 7$ dan $f(x) = 7$, maka $f(x + h) - f(x) = 7 - 7 = 0$. Akibatnya $f'(x) = \\lim_{h \\to 0} \\frac{0}{h} = 0$."
+    },
+    {
+      "id": "b2-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Dengan menggunakan definisi limit, tentukan turunan $f'(x)$ dari $f(x) = 4x + 9$.",
+      "acceptedAnswers": ["4"],
+      "displayAnswer": "$4$",
+      "placeholder": "Tulis hasil f'(x)",
+      "hints": [
+        "Tulis $f(x + h) = 4(x + h) + 9 = 4x + 4h + 9$.",
+        "Kurangkan dengan $f(x) = 4x + 9$, lalu bagi dengan $h$."
+      ],
+      "explanation": "$$f'(x) = \\lim_{h \\to 0} \\frac{(4x + 4h + 9) - (4x + 9)}{h} = \\lim_{h \\to 0} \\frac{4h}{h} = 4.$$"
+    },
+    {
+      "id": "b2-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Jika $f(x) = x^2$, maka bentuk penjabaran $f(x + h)$ yang benar adalah...",
+      "options": [
+        "$x^2 + h$",
+        "$x^2 + h^2$",
+        "$x^2 + 2xh + h^2$",
+        "$2x + 2h$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Ganti $x$ dengan $(x + h)$, sehingga diperoleh $(x + h)^2 = (x + h)(x + h)$."
+      ],
+      "explanation": "$f(x + h) = (x + h)^2 = x^2 + 2xh + h^2$. Hati-hati, jangan melupakan suku tengah $2xh$!"
+    },
+    {
+      "id": "b2-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Untuk $f(x) = x^2 + 3x$, hasil penyederhanaan $\\dfrac{f(x + h) - f(x)}{h}$ (sebelum mengambil $h \\to 0$) adalah...",
+      "options": [
+        "$2x + 3$",
+        "$2x + h + 3$",
+        "$x^2 + 2xh + 3$",
+        "$2x + h^2 + 3$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Hitung $f(x + h) = (x^2 + 2xh + h^2) + (3x + 3h)$.",
+        "Kurangkan $x^2 + 3x$ sehingga tersisa $2xh + h^2 + 3h$, lalu bagi semua suku dengan $h$."
+      ],
+      "explanation": "$$\\frac{f(x+h) - f(x)}{h} = \\frac{(x^2 + 2xh + h^2 + 3x + 3h) - (x^2 + 3x)}{h} = \\frac{h(2x + h + 3)}{h} = 2x + h + 3.$$"
+    },
+    {
+      "id": "b2-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Gunakan definisi limit untuk menentukan $f'(x)$ dari $f(x) = 3x^2$. <em>(Contoh penulisan: 6x)</em>",
+      "acceptedAnswers": ["6x", "6*x"],
+      "displayAnswer": "$6x$",
+      "placeholder": "Contoh: 6x",
+      "hints": [
+        "Jabarkan $f(x + h) = 3(x + h)^2 = 3x^2 + 6xh + 3h^2$.",
+        "Hitung $\\lim_{h \\to 0} \\frac{6xh + 3h^2}{h} = \\lim_{h \\to 0} (6x + 3h)$."
+      ],
+      "explanation": "$$f'(x) = \\lim_{h \\to 0} \\frac{3(x + h)^2 - 3x^2}{h} = \\lim_{h \\to 0} \\frac{6xh + 3h^2}{h} = \\lim_{h \\to 0} (6x + 3h) = 6x.$$"
+    },
+    {
+      "id": "b2-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Diketahui $\\lim_{h \\to 0} \\dfrac{f(2 + h) - f(2)}{h} = -5$. Pernyataan yang tepat adalah...",
+      "options": [
+        "$f(2) = -5$",
+        "$f'(2) = -5$",
+        "$f'(-5) = 2$",
+        "$f(0) = -5$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Bandingkan dengan rumus definisi $f'(a) = \\lim_{h \\to 0} \\frac{f(a + h) - f(a)}{h}$."
+      ],
+      "explanation": "Bentuk limit tersebut adalah definisi langsung dari turunan fungsi $f$ pada titik $a = 2$, yaitu $f'(2) = -5$."
+    },
+    {
+      "id": "b2-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Dengan definisi limit, turunan pertama dari $f(x) = x^2 - 4x + 1$ adalah...",
+      "options": [
+        "$2x - 4$",
+        "$2x + 4$",
+        "$x - 4$",
+        "$2x - 3$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Cari $f(x + h) = (x^2 + 2xh + h^2) - 4x - 4h + 1$.",
+        "Kurangkan $f(x)$ hingga tersisa $2xh + h^2 - 4h$, lalu bagi $h$ dan ambil $h \\to 0$."
+      ],
+      "explanation": "$$f'(x) = \\lim_{h \\to 0} \\frac{(x^2 + 2xh + h^2 - 4x - 4h + 1) - (x^2 - 4x + 1)}{h} = \\lim_{h \\to 0} (2x + h - 4) = 2x - 4.$$"
+    },
+    {
+      "id": "b2-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Dengan definisi limit, turunan pertama dari $f(x) = \\dfrac{2}{x}$ ($x \\neq 0$) adalah...",
+      "options": [
+        "$\\dfrac{2}{x^2}$",
+        "$-\\dfrac{2}{x^2}$",
+        "$-\\dfrac{1}{2x^2}$",
+        "$-\\dfrac{2}{x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Samakan penyebut $\\frac{2}{x + h} - \\frac{2}{x} = \\frac{2x - 2(x + h)}{x(x + h)}$.",
+        "Sederhanakan pembilang menjadi $-2h$, bagi dengan $h$, lalu masukkan $h = 0$."
+      ],
+      "explanation": "$$f'(x) = \\lim_{h \\to 0} \\frac{\\frac{2}{x+h} - \\frac{2}{x}}{h} = \\lim_{h \\to 0} \\frac{-2h}{h \\cdot x(x+h)} = \\lim_{h \\to 0} \\frac{-2}{x(x+h)} = -\\frac{2}{x^2}.$$"
+    },
+    {
+      "id": "b2-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = \\sqrt{x}$ ($x > 0$). Dengan merasionalkan pembilang pada definisi limit, hitung nilai $f'(9)$. <em>(Tulis sebagai pecahan, mis. 1/4)</em>",
+      "acceptedAnswers": ["1/6"],
+      "displayAnswer": "$\\dfrac{1}{6}$",
+      "placeholder": "Contoh: 1/6",
+      "hints": [
+        "Kalikan $\\frac{\\sqrt{x+h} - \\sqrt{x}}{h}$ dengan sekawannya $\\frac{\\sqrt{x+h} + \\sqrt{x}}{\\sqrt{x+h} + \\sqrt{x}}$.",
+        "Kamu akan mendapat $f'(x) = \\frac{1}{2\\sqrt{x}}$, lalu substitusikan $x = 9$."
+      ],
+      "explanation": "$$f'(x) = \\lim_{h \\to 0} \\frac{\\sqrt{x+h} - \\sqrt{x}}{h} \\cdot \\frac{\\sqrt{x+h} + \\sqrt{x}}{\\sqrt{x+h} + \\sqrt{x}} = \\lim_{h \\to 0} \\frac{1}{\\sqrt{x+h} + \\sqrt{x}} = \\frac{1}{2\\sqrt{x}}.$$ Untuk $x = 9$: $$f'(9) = \\frac{1}{2\\sqrt{9}} = \\frac{1}{6}.$$"
+    }
+  ]
+}

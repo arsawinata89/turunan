@@ -1,0 +1,168 @@
+{
+  "chapterId": 5,
+  "chapterTitle": "Bab 5: Aturan Hasil Kali & Hasil Bagi",
+  "questions": [
+    {
+      "id": "b5-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Jika $f(x) = u(x) \\cdot v(x)$, maka rumus aturan hasil kali yang benar adalah...",
+      "options": [
+        "$f'(x) = u' \\cdot v'$",
+        "$f'(x) = u'v + uv'$",
+        "$f'(x) = u'v - uv'$",
+        "$f'(x) = \\dfrac{u'v + uv'}{v^2}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Aturan hasil kali menjumlahkan dua bagian: turunkan yang pertama (yang kedua tetap) DITAMBAH yang pertama tetap (turunkan yang kedua)."
+      ],
+      "explanation": "Aturan hasil kali menyatakan bahwa $(u \\cdot v)' = u'v + uv'$."
+    },
+    {
+      "id": "b5-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Jika $f(x) = \\dfrac{u(x)}{v(x)}$ dengan $v(x) \\neq 0$, maka rumus aturan hasil bagi yang benar adalah...",
+      "options": [
+        "$\\dfrac{u'}{v'}$",
+        "$\\dfrac{u'v + uv'}{v^2}$",
+        "$\\dfrac{u'v - uv'}{v^2}$",
+        "$\\dfrac{uv' - u'v}{v^2}$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Pembilang menggunakan tanda kurang (-) dan selalu diawali dengan turunan pembilang ($u'$) dikali penyebut ($v$)."
+      ],
+      "explanation": "Aturan hasil bagi adalah $\\left(\\frac{u}{v}\\right)' = \\frac{u'v - uv'}{v^2}$."
+    },
+    {
+      "id": "b5-q3",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = (x + 1)(x^2 + 2)$ adalah...",
+      "options": [
+        "$2x$",
+        "$3x^2 + 2x + 2$",
+        "$3x^2 + 2x$",
+        "$2x^2 + 2x + 2$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Misalkan $u = x + 1 \\Rightarrow u' = 1$, dan $v = x^2 + 2 \\Rightarrow v' = 2x$.",
+        "Hitung $u'v + uv' = 1(x^2 + 2) + (x + 1)(2x)$."
+      ],
+      "explanation": "Dengan $u = x + 1, u' = 1, v = x^2 + 2, v' = 2x$: $$f'(x) = 1(x^2 + 2) + (x + 1)(2x) = x^2 + 2 + 2x^2 + 2x = 3x^2 + 2x + 2.$$"
+    },
+    {
+      "id": "b5-q4",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Diketahui $u(2) = 3$, $u'(2) = 4$, $v(2) = 5$, dan $v'(2) = -1$. Jika $f(x) = u(x) \\cdot v(x)$, hitunglah nilai $f'(2)$.",
+      "acceptedAnswers": ["17"],
+      "displayAnswer": "$17$",
+      "placeholder": "Tulis angka hasil f'(2)",
+      "hints": [
+        "Gunakan $f'(2) = u'(2)v(2) + u(2)v'(2)$.",
+        "Hitung $4(5) + 3(-1)$."
+      ],
+      "explanation": "$$f'(2) = u'(2)v(2) + u(2)v'(2) = (4)(5) + (3)(-1) = 20 - 3 = 17.$$"
+    },
+    {
+      "id": "b5-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\dfrac{2x + 1}{x - 3}$ ($x \\neq 3$) adalah...",
+      "options": [
+        "$\\dfrac{-7}{(x - 3)^2}$",
+        "$\\dfrac{7}{(x - 3)^2}$",
+        "$\\dfrac{-5}{(x - 3)^2}$",
+        "$\\dfrac{4x - 5}{(x - 3)^2}$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Misalkan $u = 2x + 1 \\Rightarrow u' = 2$, dan $v = x - 3 \\Rightarrow v' = 1$.",
+        "Hitung pembilang: $2(x - 3) - (2x + 1)(1) = 2x - 6 - 2x - 1$."
+      ],
+      "explanation": "$$f'(x) = \\frac{2(x - 3) - (2x + 1)(1)}{(x - 3)^2} = \\frac{2x - 6 - 2x - 1}{(x - 3)^2} = \\frac{-7}{(x - 3)^2}.$$"
+    },
+    {
+      "id": "b5-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Tentukan $f'(x)$ dari $f(x) = (3x - 2)(x^2 + 1)$ dalam bentuk polinomial paling sederhana.",
+      "acceptedAnswers": ["9x^2 - 4x + 3", "9*x^2-4*x+3"],
+      "displayAnswer": "$9x^2 - 4x + 3$",
+      "placeholder": "Contoh: 9x^2 - 4x + 3",
+      "hints": [
+        "Misalkan $u = 3x - 2 \\Rightarrow u' = 3$ dan $v = x^2 + 1 \\Rightarrow v' = 2x$.",
+        "Jabarkan $3(x^2 + 1) + (3x - 2)(2x) = 3x^2 + 3 + 6x^2 - 4x$."
+      ],
+      "explanation": "$$f'(x) = 3(x^2 + 1) + (3x - 2)(2x) = 3x^2 + 3 + 6x^2 - 4x = 9x^2 - 4x + 3.$$"
+    },
+    {
+      "id": "b5-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\dfrac{x^2}{x + 1}$ ($x \\neq -1$) adalah...",
+      "options": [
+        "$\\dfrac{x^2 + 2x}{(x + 1)^2}$",
+        "$\\dfrac{3x^2 + 2x}{(x + 1)^2}$",
+        "$\\dfrac{2x}{(x + 1)^2}$",
+        "$\\dfrac{x^2 - 2x}{(x + 1)^2}$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Ambil $u = x^2 \\Rightarrow u' = 2x$, dan $v = x + 1 \\Rightarrow v' = 1$.",
+        "Hitung pembilang: $2x(x + 1) - x^2(1) = 2x^2 + 2x - x^2$."
+      ],
+      "explanation": "$$f'(x) = \\frac{2x(x + 1) - x^2(1)}{(x + 1)^2} = \\frac{2x^2 + 2x - x^2}{(x + 1)^2} = \\frac{x^2 + 2x}{(x + 1)^2}.$$"
+    },
+    {
+      "id": "b5-q8",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Diketahui $u(1) = 4$, $u'(1) = 2$, $v(1) = 2$, dan $v'(1) = -2$. Jika $g(x) = \\dfrac{u(x)}{v(x)}$, hitunglah nilai $g'(1)$.",
+      "acceptedAnswers": ["3"],
+      "displayAnswer": "$3$",
+      "placeholder": "Tulis angka hasil g'(1)",
+      "hints": [
+        "Gunakan $g'(1) = \\frac{u'(1)v(1) - u(1)v'(1)}{[v(1)]^2}$.",
+        "Hitung $\\frac{2(2) - 4(-2)}{2^2} = \\frac{4 + 8}{4}$."
+      ],
+      "explanation": "$$g'(1) = \\frac{(2)(2) - (4)(-2)}{2^2} = \\frac{4 - (-8)}{4} = \\frac{12}{4} = 3.$$"
+    },
+    {
+      "id": "b5-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\dfrac{x^2 - 3}{x^2 + 1}$ adalah...",
+      "options": [
+        "$\\dfrac{8x}{(x^2 + 1)^2}$",
+        "$\\dfrac{-4x}{(x^2 + 1)^2}$",
+        "$\\dfrac{4x^3 + 8x}{(x^2 + 1)^2}$",
+        "$\\dfrac{8x}{x^2 + 1}$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Ambil $u = x^2 - 3 \\Rightarrow u' = 2x$, dan $v = x^2 + 1 \\Rightarrow v' = 2x$.",
+        "Perhatikan bahwa pada pembilang, $2x(x^2 + 1) - (x^2 - 3)(2x)$, suku $2x^3$ akan saling habis!"
+      ],
+      "explanation": "$$f'(x) = \\frac{2x(x^2 + 1) - (x^2 - 3)(2x)}{(x^2 + 1)^2} = \\frac{2x^3 + 2x - 2x^3 + 6x}{(x^2 + 1)^2} = \\frac{8x}{(x^2 + 1)^2}.$$"
+    },
+    {
+      "id": "b5-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = \\dfrac{x^2 + 5x}{x + 2}$. Hitunglah nilai $f'(0)$. <em>(Boleh ditulis pecahan seperti 5/2 atau desimal 2.5)</em>",
+      "acceptedAnswers": ["5/2", "2.5"],
+      "displayAnswer": "$\\dfrac{5}{2} = 2{,}5$",
+      "placeholder": "Contoh: 5/2 atau 2.5",
+      "hints": [
+        "Misalkan $u = x^2 + 5x \\Rightarrow u' = 2x + 5$, dan $v = x + 2 \\Rightarrow v' = 1$.",
+        "Substitusikan $x = 0$: $u(0) = 0, u'(0) = 5, v(0) = 2, v'(0) = 1$, lalu masukkan ke $\\frac{u'(0)v(0) - u(0)v'(0)}{[v(0)]^2}$."
+      ],
+      "explanation": "Dengan $u(0) = 0, u'(0) = 5, v(0) = 2, v'(0) = 1$: $$f'(0) = \\frac{5(2) - 0(1)}{2^2} = \\frac{10}{4} = \\frac{5}{2} = 2{,}5.$$"
+    }
+  ]
+}
