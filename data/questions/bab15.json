@@ -1,0 +1,151 @@
+{
+  "chapterId": 15,
+  "chapterTitle": "Bab 15: Penerapan Turunan (Optimasi & Laju)",
+  "questions": [
+    {
+      "id": "b15-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Jarak tempuh benda dinyatakan oleh $s(t) = 3t^2 + 4t$ meter ($t$ dalam detik). Kecepatan benda pada saat $t = 5$ detik adalah...",
+      "options": ["$19\\text{ m/s}$", "$30\\text{ m/s}$", "$34\\text{ m/s}$", "$95\\text{ m/s}$"],
+      "answerIndex": 2,
+      "hints": [
+        "Kecepatan adalah turunan pertama dari posisi: $v(t) = s'(t) = 6t + 4$."
+      ],
+      "explanation": "$$v(t) = s'(t) = 6t + 4 \\implies v(5) = 6(5) + 4 = 34\\text{ m/s}.$$"
+    },
+    {
+      "id": "b15-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Dua bilangan positif berjumlah $20$. Hasil kali maksimum kedua bilangan tersebut adalah...",
+      "options": ["$64$", "$96$", "$100$", "$120$"],
+      "answerIndex": 2,
+      "hints": [
+        "Jika bilangan pertama $x$, bilangan kedua $20 - x$. Fungsi hasil kali $P(x) = x(20 - x) = 20x - x^2$.",
+        "Cari $P'(x) = 20 - 2x = 0 \\Rightarrow x = 10$."
+      ],
+      "explanation": "$$P(x) = 20x - x^2 \\implies P'(x) = 20 - 2x = 0 \\implies x = 10.$$ Hasil kali maksimumnya $10 \\times 10 = 100$."
+    },
+    {
+      "id": "b15-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Kawat sepanjang $60\\text{ m}$ dibentuk menjadi pagar persegi panjang. Berapakah luas maksimum (dalam $\\text{m}^2$) yang dapat dipagari? <em>(Tulis angkanya saja)</em>",
+      "acceptedAnswers": ["225"],
+      "displayAnswer": "$225\\text{ m}^2$",
+      "placeholder": "Contoh: 225",
+      "hints": [
+        "Keliling $2p + 2l = 60 \\Rightarrow l = 30 - p$, sehingga $L(p) = 30p - p^2$.",
+        "Dari $L'(p) = 30 - 2p = 0$ diperoleh $p = 15$ dan $l = 15$."
+      ],
+      "explanation": "$$L(p) = 30p - p^2 \\implies L'(p) = 30 - 2p = 0 \\implies p = 15\\text{ m}, \\; l = 15\\text{ m}.$$ Luas maksimumnya $15 \\times 15 = 225\\text{ m}^2$."
+    },
+    {
+      "id": "b15-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Ketinggian bola yang dilempar ke atas adalah $h(t) = 20t - 5t^2$ meter ($t$ dalam detik). Ketinggian maksimum yang dicapai bola adalah...",
+      "options": ["$15\\text{ m}$", "$20\\text{ m}$", "$25\\text{ m}$", "$40\\text{ m}$"],
+      "answerIndex": 1,
+      "hints": [
+        "Tinggi maksimum terjadi saat kecepatan vertikal nol: $h'(t) = 20 - 10t = 0$.",
+        "Diperoleh $t = 2$ detik, lalu hitung $h(2)$."
+      ],
+      "explanation": "$$h'(t) = 20 - 10t = 0 \\implies t = 2\\text{ detik}.$$ Tinggi maksimum: $h(2) = 20(2) - 5(4) = 20\\text{ m}$."
+    },
+    {
+      "id": "b15-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Biaya total memproduksi $x$ unit barang adalah $C(x) = 2x^2 - 40x + 300$ (juta rupiah). Jumlah produksi $x$ agar biaya total minimum adalah...",
+      "options": ["$8$ unit", "$10$ unit", "$20$ unit", "$100$ unit"],
+      "answerIndex": 1,
+      "hints": [
+        "Selesaikan $C'(x) = 4x - 40 = 0$ dan cek $C''(x) = 4 > 0$ (minimum)."
+      ],
+      "explanation": "$$C'(x) = 4x - 40 = 0 \\implies x = 10\\text{ unit}.$$ Karena $C''(x) = 4 > 0$, biaya total minimum saat $x = 10$."
+    },
+    {
+      "id": "b15-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Keuntungan suatu usaha dari menjual $x$ produk adalah $P(x) = -x^2 + 50x - 200$ (ribu rupiah). Berapa unit produk yang harus dijual agar keuntungan maksimum?",
+      "acceptedAnswers": ["25"],
+      "displayAnswer": "$25$ unit",
+      "placeholder": "Tulis angka unit",
+      "hints": [
+        "Selesaikan $P'(x) = -2x + 50 = 0$."
+      ],
+      "explanation": "$$P'(x) = -2x + 50 = 0 \\implies x = 25\\text{ unit}.$$ Karena $P''(x) = -2 < 0$, tercapai keuntungan maksimum pada $25$ unit."
+    },
+    {
+      "id": "b15-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Jari-jari sebuah riak air berbentuk lingkaran bertambah dengan laju tetap $\\dfrac{dr}{dt} = 3\\text{ cm/detik}$. Laju pertambahan luas lingkaran ($L = \\pi r^2$) saat $r = 4\\text{ cm}$ adalah...",
+      "options": [
+        "$12\\pi\\text{ cm}^2/\\text{detik}$",
+        "$24\\pi\\text{ cm}^2/\\text{detik}$",
+        "$36\\pi\\text{ cm}^2/\\text{detik}$",
+        "$48\\pi\\text{ cm}^2/\\text{detik}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan $L = \\pi r^2$ terhadap $t$: $\\frac{dL}{dt} = 2\\pi r \\frac{dr}{dt}$.",
+        "Substitusikan $r = 4$ dan $\\frac{dr}{dt} = 3$."
+      ],
+      "explanation": "$$\\frac{dL}{dt} = 2\\pi r \\frac{dr}{dt} = 2\\pi(4)(3) = 24\\pi\\text{ cm}^2/\\text{detik}.$$"
+    },
+    {
+      "id": "b15-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Sebuah benda bergerak lurus dengan posisi $s(t) = t^3 - 9t^2 + 24t$ meter ($t \\ge 0$). Benda berhenti sesaat ($v(t) = 0$) pada detik ke-...",
+      "options": [
+        "$t = 2$ dan $t = 4$",
+        "$t = 3$ dan $t = 6$",
+        "$t = 2$ dan $t = 6$",
+        "$t = 1$ dan $t = 4$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Cari $v(t) = s'(t) = 3t^2 - 18t + 24 = 0$.",
+        "Bagi kedua ruas dengan $3$: $t^2 - 6t + 8 = 0$, lalu faktorkan."
+      ],
+      "explanation": "$$v(t) = 3t^2 - 18t + 24 = 3(t - 2)(t - 4) = 0 \\implies t = 2 \\text{ detik dan } t = 4 \\text{ detik}.$$"
+    },
+    {
+      "id": "b15-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Sebuah kotak tanpa tutup beralas persegi dibuat dari karton seluas $108\\text{ cm}^2$. Volume maksimum kotak tersebut adalah...",
+      "options": [
+        "$72\\text{ cm}^3$",
+        "$96\\text{ cm}^3$",
+        "$108\\text{ cm}^3$",
+        "$144\\text{ cm}^3$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Misalkan sisi alas $x$ dan tinggi $h$: luas karton $x^2 + 4xh = 108 \\Rightarrow h = \\frac{108 - x^2}{4x}$.",
+        "Volume $V(x) = x^2 h = 27x - \\frac{1}{4}x^3$. Selesaikan $V'(x) = 27 - \\frac{3}{4}x^2 = 0 \\Rightarrow x = 6$."
+      ],
+      "explanation": "$$V(x) = 27x - \\frac{1}{4}x^3 \\implies V'(x) = 27 - \\frac{3}{4}x^2 = 0 \\implies x^2 = 36 \\implies x = 6\\text{ cm}.$$ Maka $h = \\frac{108 - 36}{24} = 3\\text{ cm}$, sehingga $V_{\\max} = 6^2 \\times 3 = 108\\text{ cm}^3$."
+    },
+    {
+      "id": "b15-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Panjang sisi sebuah kubus bertambah dengan laju tetap $\\dfrac{ds}{dt} = 2\\text{ cm/detik}$. Berapakah laju pertambahan volume kubus ($V = s^3$) dalam $\\text{cm}^3/\\text{detik}$ saat panjang sisinya $s = 5\\text{ cm}$? <em>(Tulis angkanya saja)</em>",
+      "acceptedAnswers": ["150"],
+      "displayAnswer": "$150\\text{ cm}^3/\\text{detik}$",
+      "placeholder": "Contoh: 150",
+      "hints": [
+        "Turunkan $V = s^3$ terhadap $t$: $\\frac{dV}{dt} = 3s^2 \\frac{ds}{dt}$.",
+        "Substitusikan $s = 5$ dan $\\frac{ds}{dt} = 2$."
+      ],
+      "explanation": "$$\\frac{dV}{dt} = 3s^2 \\frac{ds}{dt} = 3(5)^2(2) = 3(25)(2) = 150\\text{ cm}^3/\\text{detik}.$$"
+    }
+  ]
+}

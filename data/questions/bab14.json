@@ -1,0 +1,146 @@
+{
+  "chapterId": 14,
+  "chapterTitle": "Bab 14: Kecekungan & Titik Belok",
+  "questions": [
+    {
+      "id": "b14-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Suatu kurva $y = f(x)$ dikatakan cekung ke atas pada suatu interval apabila pada interval tersebut...",
+      "options": ["$f'(x) > 0$", "$f''(x) > 0$", "$f''(x) < 0$", "$f''(x) = 0$"],
+      "answerIndex": 1,
+      "hints": [
+        "Kecekungan kurva ditentukan oleh tanda turunan kedua $f''(x)$."
+      ],
+      "explanation": "Jika $f''(x) > 0$ pada suatu interval, maka kurva <strong>cekung ke atas</strong> pada interval tersebut."
+    },
+    {
+      "id": "b14-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Syarat utama suatu titik $(c, f(c))$ pada kurva kontinu disebut titik belok adalah...",
+      "options": [
+        "$f'(c) = 0$",
+        "Tanda $f''(x)$ berubah saat melewati $x = c$",
+        "$f(c) = 0$",
+        "$f''(c) > 0$ di kedua sisi $x = c$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Titik belok adalah titik tempat arah kecekungan kurva benar-benar berubah (dari atas ke bawah atau sebaliknya)."
+      ],
+      "explanation": "Suatu titik adalah titik belok jika dan hanya jika terjadi perubahan tanda kecekungan ($f''(x)$ berubah tanda dari $+$ ke $-$ atau $-$ ke $+$) saat melewati $x = c$."
+    },
+    {
+      "id": "b14-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Tentukan absis ($x$) titik belok dari kurva $f(x) = x^3 - 9x^2 + 12x + 1$.",
+      "acceptedAnswers": ["3"],
+      "displayAnswer": "$x = 3$",
+      "placeholder": "Tulis angka x",
+      "hints": [
+        "Cari $f'(x) = 3x^2 - 18x + 12$, lalu $f''(x) = 6x - 18$.",
+        "Selesaikan $6x - 18 = 0$."
+      ],
+      "explanation": "$$f''(x) = 6x - 18 = 0 \\implies x = 3.$$ Tanda $f''$ berubah dari $-$ ($x < 3$) menjadi $+$ ($x > 3$), sehingga absis titik beloknya $x = 3$."
+    },
+    {
+      "id": "b14-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Kurva $f(x) = x^3 - 3x^2 + 2$ cekung ke atas pada interval...",
+      "options": ["$x > 1$", "$x < 1$", "$x > 2$", "$x < 0$"],
+      "answerIndex": 0,
+      "hints": [
+        "Syarat cekung ke atas: $f''(x) > 0$.",
+        "Hitung $f''(x) = 6x - 6 > 0$."
+      ],
+      "explanation": "$$f'(x) = 3x^2 - 6x \\implies f''(x) = 6x - 6 > 0 \\iff x > 1.$$"
+    },
+    {
+      "id": "b14-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Kurva $f(x) = -x^3 + 6x^2 - 5x + 1$ cekung ke bawah pada interval...",
+      "options": ["$x < 2$", "$x > 2$", "$x < -2$", "$x > 4$"],
+      "answerIndex": 1,
+      "hints": [
+        "Hitung $f'(x) = -3x^2 + 12x - 5$ lalu $f''(x) = -6x + 12$.",
+        "Selesaikan $-6x + 12 < 0$ dengan hati-hati pada tanda negatif!"
+      ],
+      "explanation": "$$f''(x) = -6x + 12 < 0 \\iff 12 < 6x \\iff x > 2.$$"
+    },
+    {
+      "id": "b14-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Tentukan nilai ordinat ($y$) titik belok dari kurva $f(x) = x^3 - 3x^2 + 4$.",
+      "acceptedAnswers": ["2"],
+      "displayAnswer": "$y = 2$",
+      "placeholder": "Tulis angka y",
+      "hints": [
+        "Cari absis titik belok dari $f''(x) = 6x - 6 = 0 \\Rightarrow x = 1$.",
+        "Substitusikan $x = 1$ ke fungsi asal $f(x)$."
+      ],
+      "explanation": "$$f''(x) = 6x - 6 = 0 \\implies x = 1.$$ Maka $y = f(1) = 1 - 3 + 4 = 2$ (titik beloknya $(1, 2)$)."
+    },
+    {
+      "id": "b14-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Koordinat titik belok kurva $f(x) = x^3 + 6x^2 + 9x + 5$ adalah...",
+      "options": ["$(-2, 3)$", "$(2, 55)$", "$(-2, 5)$", "$(-1, 1)$"],
+      "answerIndex": 0,
+      "hints": [
+        "Selesaikan $f''(x) = 6x + 12 = 0 \\Rightarrow x = -2$.",
+        "Hitung $f(-2) = (-2)^3 + 6(-2)^2 + 9(-2) + 5$."
+      ],
+      "explanation": "$$f''(x) = 6x + 12 = 0 \\implies x = -2.$$ Lalu $f(-2) = -8 + 24 - 18 + 5 = 3$, jadi titik beloknya $(-2, 3)$."
+    },
+    {
+      "id": "b14-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Di antara fungsi berikut, manakah yang <strong>selalu cekung ke atas</strong> untuk setiap bilangan real $x$?",
+      "options": [
+        "$f(x) = x^3$",
+        "$f(x) = -x^2 + 5x$",
+        "$f(x) = x^2 + 4x - 1$",
+        "$f(x) = \\sin x$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Cek fungsi mana yang turunan keduanya $f''(x)$ selalu bernilai positif untuk semua $x$."
+      ],
+      "explanation": "Untuk $f(x) = x^2 + 4x - 1$, turunan keduanya $f''(x) = 2 > 0$ untuk semua $x \\in \\mathbb{R}$, sehingga selalu cekung ke atas."
+    },
+    {
+      "id": "b14-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Banyaknya titik belok yang dimiliki kurva $f(x) = x^4 - 12x^2 + 7$ adalah...",
+      "options": ["$0$", "$1$", "$2$", "$3$"],
+      "answerIndex": 2,
+      "hints": [
+        "Hitung $f''(x) = 12x^2 - 24 = 12(x^2 - 2)$.",
+        "Akar-akar $f''(x) = 0$ adalah $x = -\\sqrt{2}$ dan $x = \\sqrt{2}$, dan tanda $f''$ berubah di kedua titik tersebut."
+      ],
+      "explanation": "$$f''(x) = 12(x - \\sqrt{2})(x + \\sqrt{2}) = 0 \\implies x = \\pm\\sqrt{2}.$$ Tanda $f''$ adalah $(+, -, +)$, sehingga terdapat <strong>2</strong> titik belok."
+    },
+    {
+      "id": "b14-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Kurva $f(x) = x^4 - 4x^3 + 10$ cekung ke bawah pada interval $(a, b)$. Hitunglah nilai $a + b$.",
+      "acceptedAnswers": ["2"],
+      "displayAnswer": "$2$",
+      "placeholder": "Tulis angka a + b",
+      "hints": [
+        "Cari $f'(x) = 4x^3 - 12x^2$, lalu $f''(x) = 12x^2 - 24x = 12x(x - 2)$.",
+        "Cekung ke bawah artinya $12x(x - 2) < 0$, yaitu $0 < x < 2$."
+      ],
+      "explanation": "$$f''(x) = 12x(x - 2) < 0 \\iff 0 < x < 2.$$ Diperoleh $a = 0$ dan $b = 2$, sehingga $a + b = 2$."
+    }
+  ]
+}

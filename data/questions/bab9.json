@@ -1,0 +1,155 @@
+{
+  "chapterId": 9,
+  "chapterTitle": "Bab 9: Turunan Tingkat Tinggi",
+  "questions": [
+    {
+      "id": "b9-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Notasi Leibniz yang tepat untuk menyatakan turunan kedua fungsi $y$ terhadap $x$ adalah...",
+      "options": [
+        "$\\left(\\dfrac{dy}{dx}\\right)^2$",
+        "$\\dfrac{d^2 y}{dx^2}$",
+        "$\\dfrac{dy^2}{dx^2}$",
+        "$\\dfrac{d^2 y}{d^2 x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunan kedua berasal dari $\\frac{d}{dx}\\left(\\frac{dy}{dx}\\right)$ sehingga pangkat $2$ berada di $d$ pada pembilang dan di $x$ pada penyebut."
+      ],
+      "explanation": "Notasi Leibniz untuk turunan kedua adalah $\\frac{d^2y}{dx^2}$ (dibaca: d kuadrat y per dx kuadrat)."
+    },
+    {
+      "id": "b9-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Jika $f(x) = x^4$, maka turunan keduanya $f''(x)$ adalah...",
+      "options": ["$4x^3$", "$12x^2$", "$24x$", "$12x^3$"],
+      "answerIndex": 1,
+      "hints": [
+        "Cari $f'(x) = 4x^3$ dulu, lalu turunkan sekali lagi."
+      ],
+      "explanation": "$$f'(x) = 4x^3 \\implies f''(x) = 4(3x^2) = 12x^2.$$"
+    },
+    {
+      "id": "b9-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = 2x^3 - 5x^2 + 4x - 1$. Hitunglah nilai $f''(2)$.",
+      "acceptedAnswers": ["14"],
+      "displayAnswer": "$14$",
+      "placeholder": "Tulis angka hasil f''(2)",
+      "hints": [
+        "Hitung $f'(x) = 6x^2 - 10x + 4$, lalu $f''(x) = 12x - 10$.",
+        "Substitusikan $x = 2$ ke $f''(x)$."
+      ],
+      "explanation": "$$f'(x) = 6x^2 - 10x + 4 \\implies f''(x) = 12x - 10.$$ Maka $f''(2) = 12(2) - 10 = 14$."
+    },
+    {
+      "id": "b9-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan ketiga dari $f(x) = x^3 + 7x^2 - 9x + 5$ adalah...",
+      "options": ["$6x + 14$", "$6$", "$3$", "$0$"],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan berturut-turut 3 kali: $f'(x) = 3x^2 + 14x - 9$, lalu $f''(x) = 6x + 14$."
+      ],
+      "explanation": "$$f'(x) = 3x^2 + 14x - 9, \\quad f''(x) = 6x + 14, \\quad f'''(x) = 6.$$"
+    },
+    {
+      "id": "b9-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Jika $f(x) = 5x^2 - 8x + 100$, maka nilai turunan ketiga $f'''(x)$ adalah...",
+      "options": ["$10$", "$5$", "$0$", "$-8$"],
+      "answerIndex": 2,
+      "hints": [
+        "Polinomial berderajat $2$ jika diturunkan lebih dari $2$ kali hasilnya selalu nol."
+      ],
+      "explanation": "$$f'(x) = 10x - 8, \\quad f''(x) = 10, \\quad f'''(x) = 0.$$"
+    },
+    {
+      "id": "b9-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Posisi sebuah partikel dinyatakan oleh $s(t) = t^3 - 3t^2 + 5t$ meter ($t$ dalam detik). Berapakah percepatan partikel (dalam $\\text{m/s}^2$) pada saat $t = 4$ detik? <em>(Tulis angkanya saja)</em>",
+      "acceptedAnswers": ["18"],
+      "displayAnswer": "$18\\text{ m/s}^2$",
+      "placeholder": "Contoh: 18",
+      "hints": [
+        "Percepatan adalah turunan kedua dari posisi: $a(t) = s''(t)$.",
+        "Hitung $v(t) = 3t^2 - 6t + 5$, lalu $a(t) = 6t - 6$, dan masukkan $t = 4$."
+      ],
+      "explanation": "$$v(t) = s'(t) = 3t^2 - 6t + 5 \\implies a(t) = s''(t) = 6t - 6.$$ Pada $t = 4$: $$a(4) = 6(4) - 6 = 18\\text{ m/s}^2.$$"
+    },
+    {
+      "id": "b9-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan kedua dari $f(x) = \\cos(3x)$ adalah...",
+      "options": [
+        "$-3\\sin(3x)$",
+        "$9\\cos(3x)$",
+        "$-9\\cos(3x)$",
+        "$-9\\sin(3x)$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Turunan pertama: $f'(x) = -3\\sin(3x)$.",
+        "Turunkan sekali lagi memakai aturan rantai: $-3 \\cdot (\\cos(3x)) \\cdot 3$."
+      ],
+      "explanation": "$$f'(x) = -3\\sin(3x) \\implies f''(x) = -3 \\cdot 3\\cos(3x) = -9\\cos(3x).$$"
+    },
+    {
+      "id": "b9-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan kedua dari $f(x) = \\dfrac{1}{x}$ ($x \\neq 0$) adalah...",
+      "options": [
+        "$-\\dfrac{1}{x^2}$",
+        "$\\dfrac{2}{x^3}$",
+        "$-\\dfrac{2}{x^3}$",
+        "$\\dfrac{1}{x^3}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Tulis $f(x) = x^{-1}$, sehingga $f'(x) = -x^{-2}$.",
+        "Turunkan lagi: $(-1)(-2)x^{-3} = +2x^{-3}$."
+      ],
+      "explanation": "$$f(x) = x^{-1} \\implies f'(x) = -x^{-2} \\implies f''(x) = 2x^{-3} = \\frac{2}{x^3}.$$"
+    },
+    {
+      "id": "b9-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Jika $f(x) = e^{2x}$, maka turunan keempat $f^{(4)}(x)$ adalah...",
+      "options": [
+        "$8e^{2x}$",
+        "$16e^{2x}$",
+        "$2e^{2x}$",
+        "$32e^{2x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Setiap kali $e^{2x}$ diturunkan, muncul faktor pengali $2$ baru.",
+        "Untuk turunan ke-4, koefisiennya adalah $2^4 = 16$."
+      ],
+      "explanation": "$$f'(x) = 2e^{2x}, \\quad f''(x) = 4e^{2x}, \\quad f'''(x) = 8e^{2x}, \\quad f^{(4)}(x) = 16e^{2x}.$$"
+    },
+    {
+      "id": "b9-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = \\ln(x)$ ($x > 0$). Hitunglah nilai $f''\\left(\\dfrac{1}{2}\\right)$.",
+      "acceptedAnswers": ["-4"],
+      "displayAnswer": "$-4$",
+      "placeholder": "Tulis angka hasil",
+      "hints": [
+        "Cari $f'(x) = \\frac{1}{x} = x^{-1}$, lalu turunkan lagi menjadi $f''(x) = -x^{-2} = -\\frac{1}{x^2}$.",
+        "Substitusikan $x = \\frac{1}{2}$: $-\\frac{1}{(1/2)^2} = -\\frac{1}{1/4}$."
+      ],
+      "explanation": "$$f'(x) = x^{-1} \\implies f''(x) = -x^{-2} = -\\frac{1}{x^2}.$$ Maka $f''\\left(\\frac{1}{2}\\right) = -\\frac{1}{1/4} = -4$."
+    }
+  ]
+}

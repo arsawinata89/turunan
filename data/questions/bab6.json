@@ -1,0 +1,168 @@
+{
+  "chapterId": 6,
+  "chapterTitle": "Bab 6: Aturan Rantai (Fungsi Komposisi)",
+  "questions": [
+    {
+      "id": "b6-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Jika $h(x) = f(g(x))$, maka rumus aturan rantai untuk $h'(x)$ yang benar adalah...",
+      "options": [
+        "$f'(x) \\cdot g'(x)$",
+        "$f'(g(x)) \\cdot g'(x)$",
+        "$f'(g(x)) + g'(x)$",
+        "$f(g'(x))$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan fungsi luarnya terlebih dahulu dengan isi tetap $g(x)$, lalu kalikan dengan turunan fungsi dalam $g'(x)$."
+      ],
+      "explanation": "Aturan rantai menyatakan $\\frac{d}{dx}[f(g(x))] = f'(g(x)) \\cdot g'(x)$."
+    },
+    {
+      "id": "b6-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = (2x + 5)^4$ adalah...",
+      "options": [
+        "$4(2x + 5)^3$",
+        "$8(2x + 5)^3$",
+        "$4(2)^3$",
+        "$8(2x + 5)^4$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Ambil $u = 2x + 5 \\Rightarrow u' = 2$.",
+        "Gunakan $4u^3 \\cdot u' = 4(2x + 5)^3 \\cdot 2$."
+      ],
+      "explanation": "Dengan aturan rantai: $$f'(x) = 4(2x + 5)^3 \\cdot \\frac{d}{dx}(2x + 5) = 4(2x + 5)^3 \\cdot 2 = 8(2x + 5)^3.$$"
+    },
+    {
+      "id": "b6-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = (3x - 1)^3$. Hitunglah nilai $f'(1)$.",
+      "acceptedAnswers": ["36"],
+      "displayAnswer": "$36$",
+      "placeholder": "Tulis angka hasil f'(1)",
+      "hints": [
+        "Cari dulu $f'(x) = 3(3x - 1)^2 \\cdot 3 = 9(3x - 1)^2$.",
+        "Substitusikan $x = 1$: $9(3(1) - 1)^2 = 9(2)^2$."
+      ],
+      "explanation": "$$f'(x) = 3(3x - 1)^2 \\cdot 3 = 9(3x - 1)^2.$$ Maka $f'(1) = 9(3 - 1)^2 = 9(4) = 36$."
+    },
+    {
+      "id": "b6-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = (x^2 + 1)^3$ adalah...",
+      "options": [
+        "$3(x^2 + 1)^2$",
+        "$6x(x^2 + 1)^2$",
+        "$3x(x^2 + 1)^2$",
+        "$6x^2(x^2 + 1)^2$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Fungsi dalam $u = x^2 + 1$ memiliki turunan $u' = 2x$.",
+        "Hitung $3(x^2 + 1)^2 \\cdot (2x)$."
+      ],
+      "explanation": "$$f'(x) = 3(x^2 + 1)^2 \\cdot (2x) = 6x(x^2 + 1)^2.$$"
+    },
+    {
+      "id": "b6-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\sqrt{4x + 1}$ ($4x + 1 > 0$) adalah...",
+      "options": [
+        "$\\dfrac{1}{2\\sqrt{4x + 1}}$",
+        "$\\dfrac{2}{\\sqrt{4x + 1}}$",
+        "$\\dfrac{4}{\\sqrt{4x + 1}}$",
+        "$2\\sqrt{4x + 1}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Gunakan rumus cepat $\\frac{d}{dx}(\\sqrt{u}) = \\frac{u'}{2\\sqrt{u}}$ dengan $u = 4x + 1$.",
+        "Karena $u' = 4$, maka $\\frac{4}{2\\sqrt{4x + 1}} = \\frac{2}{\\sqrt{4x + 1}}$."
+      ],
+      "explanation": "Dengan $u = 4x + 1 \\Rightarrow u' = 4$: $$f'(x) = \\frac{u'}{2\\sqrt{u}} = \\frac{4}{2\\sqrt{4x + 1}} = \\frac{2}{\\sqrt{4x + 1}}.$$"
+    },
+    {
+      "id": "b6-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = (x^2 - 3x + 4)^4$. Hitunglah nilai $f'(2)$.",
+      "acceptedAnswers": ["32"],
+      "displayAnswer": "$32$",
+      "placeholder": "Tulis angka hasil f'(2)",
+      "hints": [
+        "Turunkan dengan aturan rantai: $f'(x) = 4(x^2 - 3x + 4)^3 \\cdot (2x - 3)$.",
+        "Di $x = 2$: $x^2 - 3x + 4 = 4 - 6 + 4 = 2$ dan $2x - 3 = 1$, sehingga $4(2)^3(1)$."
+      ],
+      "explanation": "$$f'(x) = 4(x^2 - 3x + 4)^3(2x - 3).$$ Untuk $x = 2$: $$f'(2) = 4(4 - 6 + 4)^3(4 - 3) = 4(2)^3(1) = 4(8) = 32.$$"
+    },
+    {
+      "id": "b6-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $y = \\dfrac{1}{(5x - 2)^2}$ adalah...",
+      "options": [
+        "$-\\dfrac{10}{(5x - 2)^3}$",
+        "$\\dfrac{10}{(5x - 2)^3}$",
+        "$-\\dfrac{2}{(5x - 2)^3}$",
+        "$-\\dfrac{10}{(5x - 2)}$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Tulis ulang sebagai $y = (5x - 2)^{-2}$.",
+        "Turunkan menjadi $-2(5x - 2)^{-3} \\cdot 5$."
+      ],
+      "explanation": "$$y = (5x - 2)^{-2} \\implies y' = -2(5x - 2)^{-3} \\cdot 5 = -\\frac{10}{(5x - 2)^3}.$$"
+    },
+    {
+      "id": "b6-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Diketahui $h(x) = f(g(x))$ dengan $g(2) = 5$, $g'(2) = 3$, dan $f'(5) = -4$. Nilai $h'(2)$ adalah...",
+      "options": ["$-20$", "$-12$", "$12$", "$-1$"],
+      "answerIndex": 1,
+      "hints": [
+        "Gunakan $h'(2) = f'(g(2)) \\cdot g'(2)$.",
+        "Substitusikan $g(2) = 5$, lalu hitung $f'(5) \\cdot g'(2)$."
+      ],
+      "explanation": "$$h'(2) = f'(g(2)) \\cdot g'(2) = f'(5) \\cdot 3 = (-4)(3) = -12.$$"
+    },
+    {
+      "id": "b6-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\sqrt{x^3 - 2x + 5}$ adalah...",
+      "options": [
+        "$\\dfrac{3x^2 - 2}{\\sqrt{x^3 - 2x + 5}}$",
+        "$\\dfrac{3x^2 - 2}{2\\sqrt{x^3 - 2x + 5}}$",
+        "$\\dfrac{3x^2}{2\\sqrt{x^3 - 2x + 5}}$",
+        "$\\dfrac{1}{2\\sqrt{3x^2 - 2}}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Ambil $u = x^3 - 2x + 5 \\Rightarrow u' = 3x^2 - 2$.",
+        "Masukkan ke rumus $\\frac{u'}{2\\sqrt{u}}$."
+      ],
+      "explanation": "Dengan $u = x^3 - 2x + 5$ dan $u' = 3x^2 - 2$: $$f'(x) = \\frac{3x^2 - 2}{2\\sqrt{x^3 - 2x + 5}}.$$"
+    },
+    {
+      "id": "b6-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = (2x - 1)^3(x + 2)$. Hitunglah nilai $f'(1)$.",
+      "acceptedAnswers": ["19"],
+      "displayAnswer": "$19$",
+      "placeholder": "Tulis angka hasil f'(1)",
+      "hints": [
+        "Gabungkan aturan hasil kali dan aturan rantai: ambil $u = (2x - 1)^3$ dan $v = x + 2$.",
+        "Hitung $u' = 6(2x - 1)^2$ dan $v' = 1$. Pada $x = 1$: $u(1) = 1, u'(1) = 6, v(1) = 3, v'(1) = 1$."
+      ],
+      "explanation": "Dengan $u = (2x - 1)^3 \\Rightarrow u' = 6(2x - 1)^2$ dan $v = x + 2 \\Rightarrow v' = 1$: pada $x = 1$, $u(1) = 1, u'(1) = 6, v(1) = 3, v'(1) = 1$. Maka: $$f'(1) = u'(1)v(1) + u(1)v'(1) = 6(3) + 1(1) = 19.$$"
+    }
+  ]
+}

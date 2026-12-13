@@ -1,0 +1,160 @@
+{
+  "chapterId": 7,
+  "chapterTitle": "Bab 7: Turunan Fungsi Trigonometri",
+  "questions": [
+    {
+      "id": "b7-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\cos x$ adalah...",
+      "options": ["$\\sin x$", "$-\\sin x$", "$\\sec^2 x$", "$-\\cos x$"],
+      "answerIndex": 1,
+      "hints": [
+        "Ingat aturan 'Co = Minus': fungsi berawalan co- memiliki turunan bertanda negatif."
+      ],
+      "explanation": "Turunan dasar fungsi kosinus adalah $\\frac{d}{dx}(\\cos x) = -\\sin x$."
+    },
+    {
+      "id": "b7-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = 4\\sin x + 3\\cos x$ adalah...",
+      "options": [
+        "$4\\cos x + 3\\sin x$",
+        "$4\\cos x - 3\\sin x$",
+        "$-4\\cos x - 3\\sin x$",
+        "$4\\sin x - 3\\cos x$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan tiap suku: $(\\sin x)' = \\cos x$ dan $(\\cos x)' = -\\sin x$."
+      ],
+      "explanation": "$$f'(x) = 4(\\cos x) + 3(-\\sin x) = 4\\cos x - 3\\sin x.$$"
+    },
+    {
+      "id": "b7-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = \\sin(5x)$. Hitunglah nilai $f'(0)$.",
+      "acceptedAnswers": ["5"],
+      "displayAnswer": "$5$",
+      "placeholder": "Tulis angka hasil f'(0)",
+      "hints": [
+        "Gunakan aturan rantai: $f'(x) = 5\\cos(5x)$.",
+        "Substitusikan $x = 0$ dan ingat bahwa $\\cos(0) = 1$."
+      ],
+      "explanation": "$$f'(x) = 5\\cos(5x) \\implies f'(0) = 5\\cos(0) = 5(1) = 5.$$"
+    },
+    {
+      "id": "b7-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\tan x$ adalah...",
+      "options": ["$\\sec x$", "$\\sec^2 x$", "$-\\csc^2 x$", "$\\cot x$"],
+      "answerIndex": 1,
+      "hints": [
+        "Turunan $\\tan x = \\frac{\\sin x}{\\cos x}$ menghasilkan $\\frac{1}{\\cos^2 x}$."
+      ],
+      "explanation": "Dengan aturan hasil bagi pada $\\frac{\\sin x}{\\cos x}$, diperoleh $\\frac{\\cos^2 x + \\sin^2 x}{\\cos^2 x} = \\frac{1}{\\cos^2 x} = \\sec^2 x$."
+    },
+    {
+      "id": "b7-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\cos(3x - 2)$ adalah...",
+      "options": [
+        "$3\\sin(3x - 2)$",
+        "$-3\\sin(3x - 2)$",
+        "$-\\sin(3x - 2)$",
+        "$-3\\cos(3x - 2)$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Sudutnya $u = 3x - 2$ dengan $u' = 3$.",
+        "Terapkan $(\\cos u)' = -\\sin(u) \\cdot u'$."
+      ],
+      "explanation": "$$f'(x) = -\\sin(3x - 2) \\cdot 3 = -3\\sin(3x - 2).$$"
+    },
+    {
+      "id": "b7-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = 2\\sin x + \\tan x$. Hitunglah nilai $f'(0)$.",
+      "acceptedAnswers": ["3"],
+      "displayAnswer": "$3$",
+      "placeholder": "Tulis angka hasil f'(0)",
+      "hints": [
+        "Cari turunannya: $f'(x) = 2\\cos x + \\sec^2 x$.",
+        "Pada $x = 0$: $\\cos(0) = 1$ dan $\\sec(0) = \\frac{1}{\\cos 0} = 1$."
+      ],
+      "explanation": "$$f'(x) = 2\\cos x + \\sec^2 x.$$ Maka $f'(0) = 2(1) + 1^2 = 3$."
+    },
+    {
+      "id": "b7-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\sin^2 x$ adalah...",
+      "options": [
+        "$\\cos^2 x$",
+        "$2\\sin x$",
+        "$2\\sin x \\cos x$",
+        "$-2\\sin x \\cos x$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Tulis $\\sin^2 x = (\\sin x)^2$ lalu terapkan aturan rantai.",
+        "Turunkan pangkat $2$ dulu menjadi $2(\\sin x)^1$, lalu kalikan turunan $\\sin x$ yaitu $\\cos x$."
+      ],
+      "explanation": "$$f'(x) = 2(\\sin x)^1 \\cdot \\frac{d}{dx}(\\sin x) = 2\\sin x \\cos x \\quad (= \\sin 2x).$$"
+    },
+    {
+      "id": "b7-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = x \\sin x$ adalah...",
+      "options": [
+        "$\\cos x$",
+        "$\\sin x + x\\cos x$",
+        "$\\sin x - x\\cos x$",
+        "$x\\cos x$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Gunakan aturan hasil kali dengan $u = x$ ($u' = 1$) dan $v = \\sin x$ ($v' = \\cos x$)."
+      ],
+      "explanation": "$$f'(x) = (1)(\\sin x) + (x)(\\cos x) = \\sin x + x\\cos x.$$"
+    },
+    {
+      "id": "b7-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\cos(x^2 + 1)$ adalah...",
+      "options": [
+        "$-\\sin(2x)$",
+        "$2x\\sin(x^2 + 1)$",
+        "$-2x\\sin(x^2 + 1)$",
+        "$-2x\\cos(x^2 + 1)$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Sudutnya adalah $u = x^2 + 1$, sehingga $u' = 2x$.",
+        "Masukkan ke rumus $(\\cos u)' = -\\sin(u) \\cdot u'$."
+      ],
+      "explanation": "$$f'(x) = -\\sin(x^2 + 1) \\cdot (2x) = -2x\\sin(x^2 + 1).$$"
+    },
+    {
+      "id": "b7-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = \\dfrac{\\sin x}{1 + \\cos x}$. Hitunglah nilai $f'(0)$. <em>(Boleh ditulis pecahan seperti 1/2 atau desimal 0.5)</em>",
+      "acceptedAnswers": ["1/2", "0.5"],
+      "displayAnswer": "$\\dfrac{1}{2} = 0{,}5$",
+      "placeholder": "Contoh: 1/2 atau 0.5",
+      "hints": [
+        "Gunakan aturan hasil bagi: $u = \\sin x \\Rightarrow u' = \\cos x$, dan $v = 1 + \\cos x \\Rightarrow v' = -\\sin x$.",
+        "Di $x = 0$: $u(0) = 0, u'(0) = 1, v(0) = 2, v'(0) = 0$, lalu hitung $\\frac{u'(0)v(0) - u(0)v'(0)}{[v(0)]^2}$."
+      ],
+      "explanation": "Dengan aturan hasil bagi: $$f'(x) = \\frac{\\cos x(1 + \\cos x) - \\sin x(-\\sin x)}{(1 + \\cos x)^2} = \\frac{\\cos x + 1}{(1 + \\cos x)^2} = \\frac{1}{1 + \\cos x}.$$ Untuk $x = 0$: $$f'(0) = \\frac{1}{1 + \\cos 0} = \\frac{1}{2} = 0{,}5.$$"
+    }
+  ]
+}

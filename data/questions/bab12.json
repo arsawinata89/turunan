@@ -1,0 +1,150 @@
+{
+  "chapterId": 12,
+  "chapterTitle": "Bab 12: Fungsi Naik, Turun & Titik Stasioner",
+  "questions": [
+    {
+      "id": "b12-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Suatu fungsi terdiferensialkan $f(x)$ dikatakan naik pada suatu interval apabila pada interval tersebut...",
+      "options": ["$f(x) > 0$", "$f'(x) > 0$", "$f'(x) < 0$", "$f'(x) = 0$"],
+      "answerIndex": 1,
+      "hints": [
+        "Arah naik/turun ditentukan oleh tanda kemiringan garis singgung $f'(x)$."
+      ],
+      "explanation": "Jika $f'(x) > 0$ pada suatu interval, kemiringan kurva positif sehingga $f(x)$ naik pada interval tersebut."
+    },
+    {
+      "id": "b12-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Syarat terjadinya titik stasioner fungsi terdiferensialkan $f(x)$ di $x = c$ adalah...",
+      "options": ["$f(c) = 0$", "$f'(c) = 0$", "$f''(c) = 0$", "$f'(c) = 1$"],
+      "answerIndex": 1,
+      "hints": [
+        "Stasioner artinya 'diam/mendatar' — gradien garis singgungnya bernilai nol."
+      ],
+      "explanation": "Titik stasioner terjadi saat garis singgung mendatar, yaitu $f'(c) = 0$."
+    },
+    {
+      "id": "b12-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Tentukan nilai $x$ yang merupakan titik stasioner dari fungsi $f(x) = x^2 - 8x + 10$.",
+      "acceptedAnswers": ["4"],
+      "displayAnswer": "$x = 4$",
+      "placeholder": "Tulis angka x",
+      "hints": [
+        "Turunkan $f(x)$ menjadi $f'(x) = 2x - 8$, lalu buat sama dengan $0$."
+      ],
+      "explanation": "$$f'(x) = 2x - 8 = 0 \\implies 2x = 8 \\implies x = 4.$$"
+    },
+    {
+      "id": "b12-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Fungsi $f(x) = -x^2 + 4x + 1$ naik pada interval...",
+      "options": ["$x > 2$", "$x < 2$", "$x > -2$", "$x < -2$"],
+      "answerIndex": 1,
+      "hints": [
+        "Syarat naik: $f'(x) = -2x + 4 > 0$.",
+        "Pindahkan $-2x$ ke kanan: $4 > 2x \\Rightarrow x < 2$."
+      ],
+      "explanation": "$$f'(x) = -2x + 4 > 0 \\iff 2x < 4 \\iff x < 2.$$"
+    },
+    {
+      "id": "b12-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Fungsi $f(x) = x^3 - 3x^2 - 9x + 2$ turun pada interval...",
+      "options": [
+        "$-1 < x < 3$",
+        "$x < -1$ atau $x > 3$",
+        "$-3 < x < 1$",
+        "$x > 3$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Faktorkan $f'(x) = 3x^2 - 6x - 9 = 3(x + 1)(x - 3)$.",
+        "Uji $x = 0$: $f'(0) = -9 < 0$, jadi selang antara $-1$ dan $3$ bertanda negatif (turun)."
+      ],
+      "explanation": "$$f'(x) = 3(x + 1)(x - 3) < 0 \\iff -1 < x < 3.$$"
+    },
+    {
+      "id": "b12-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = x^3 - 6x^2 + 5$. Misalkan $x_1 < x_2$ adalah dua absis titik stasioner fungsi $f$. Hitunglah $x_2 - x_1$.",
+      "acceptedAnswers": ["4"],
+      "displayAnswer": "$4$",
+      "placeholder": "Tulis angka hasil",
+      "hints": [
+        "Cari $f'(x) = 3x^2 - 12x = 3x(x - 4) = 0$.",
+        "Diperoleh $x_1 = 0$ dan $x_2 = 4$."
+      ],
+      "explanation": "$$f'(x) = 3x(x - 4) = 0 \\implies x_1 = 0, \\; x_2 = 4.$$ Maka $x_2 - x_1 = 4 - 0 = 4$."
+    },
+    {
+      "id": "b12-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Fungsi $f(x) = x^3 - 12x + 1$ naik pada interval...",
+      "options": [
+        "$-2 < x < 2$",
+        "$x < -2$ atau $x > 2$",
+        "$x > 2$ saja",
+        "$x < -4$ atau $x > 4$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Faktorkan $f'(x) = 3x^2 - 12 = 3(x - 2)(x + 2) > 0$."
+      ],
+      "explanation": "$$f'(x) = 3(x - 2)(x + 2) > 0 \\iff x < -2 \\text{ atau } x > 2.$$"
+    },
+    {
+      "id": "b12-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Koordinat titik balik minimum dari $f(x) = x^2 - 10x + 21$ adalah...",
+      "options": ["$(5, -4)$", "$(5, 4)$", "$(-5, 96)$", "$(10, 21)$"],
+      "answerIndex": 0,
+      "hints": [
+        "Dari $f'(x) = 2x - 10 = 0$ didapat $x = 5$.",
+        "Substitusikan $x = 5$ ke fungsi asal $f(x)$."
+      ],
+      "explanation": "$$f'(x) = 2x - 10 = 0 \\implies x = 5, \\quad f(5) = 25 - 50 + 21 = -4.$$ Jadi titik balik minimumnya $(5, -4)$."
+    },
+    {
+      "id": "b12-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Perhatikan fungsi $f(x) = x^3 + 3x^2 + 3x + 5$. Pernyataan yang benar tentang perilaku fungsi ini adalah...",
+      "options": [
+        "Memiliki satu titik balik maksimum dan satu titik balik minimum",
+        "Tidak pernah turun; titik $(-1, 4)$ adalah titik belok horizontal",
+        "Selalu turun untuk semua $x$",
+        "Turun pada $x < -1$ dan naik pada $x > -1$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Cari $f'(x) = 3x^2 + 6x + 3$ lalu faktorkan menjadi kuadrat sempurna $3(x + 1)^2$.",
+        "Karena $3(x + 1)^2 \\ge 0$ untuk semua $x$, tanda $f'$ tidak pernah negatif!"
+      ],
+      "explanation": "$$f'(x) = 3x^2 + 6x + 3 = 3(x + 1)^2 \\ge 0.$$ Karena tanda $f'$ tidak berubah di sekitar $x = -1$ ($+ \\to +$), fungsi tidak pernah turun dan $(-1, 4)$ merupakan titik belok horizontal."
+    },
+    {
+      "id": "b12-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = 2x^3 - 9x^2 + 12x - 3$. Tentukan nilai ordinat ($y$) pada titik balik maksimumnya!",
+      "acceptedAnswers": ["2"],
+      "displayAnswer": "$2$",
+      "placeholder": "Tulis angka y maksimum",
+      "hints": [
+        "Cari $f'(x) = 6x^2 - 18x + 12 = 6(x - 1)(x - 2) = 0 \\Rightarrow x = 1$ atau $x = 2$.",
+        "Tanda $f'$ adalah $(+ \\text{ di } x < 1)$, $(- \\text{ di } 1 < x < 2)$, $(+ \\text{ di } x > 2)$, sehingga balik maksimum terjadi di $x = 1$. Hitung $f(1)$!"
+      ],
+      "explanation": "$$f'(x) = 6(x - 1)(x - 2) = 0 \\implies x = 1 \\;(\\text{balik maksimum}), \\; x = 2 \\;(\\text{balik minimum}).$$ Maka $y_{\\text{maks}} = f(1) = 2(1) - 9(1) + 12(1) - 3 = 2$."
+    }
+  ]
+}

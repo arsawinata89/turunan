@@ -1,0 +1,159 @@
+{
+  "chapterId": 8,
+  "chapterTitle": "Bab 8: Turunan Eksponen & Logaritma",
+  "questions": [
+    {
+      "id": "b8-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = e^x$ adalah...",
+      "options": ["$x e^{x-1}$", "$e^x$", "$\\ln x$", "$\\dfrac{e^x}{x}$"],
+      "answerIndex": 1,
+      "hints": [
+        "Keistimewaan bilangan Euler $e$ adalah fungsi $e^x$ sama dengan turunannya sendiri!"
+      ],
+      "explanation": "Turunan fungsi eksponen natural adalah $\\frac{d}{dx}(e^x) = e^x$."
+    },
+    {
+      "id": "b8-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\ln x$ ($x > 0$) adalah...",
+      "options": ["$e^x$", "$\\dfrac{1}{x}$", "$\\dfrac{1}{\\ln x}$", "$-\\dfrac{1}{x^2}$"],
+      "answerIndex": 1,
+      "hints": [
+        "Ingat rumus dasar turunan logaritma natural."
+      ],
+      "explanation": "Untuk $x > 0$, $\\frac{d}{dx}(\\ln x) = \\frac{1}{x}$."
+    },
+    {
+      "id": "b8-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = e^{4x}$. Hitunglah nilai $f'(0)$.",
+      "acceptedAnswers": ["4"],
+      "displayAnswer": "$4$",
+      "placeholder": "Tulis angka hasil f'(0)",
+      "hints": [
+        "Gunakan aturan rantai: $f'(x) = 4e^{4x}$.",
+        "Substitusikan $x = 0$ dan ingat bahwa $e^0 = 1$."
+      ],
+      "explanation": "$$f'(x) = e^{4x} \\cdot 4 = 4e^{4x} \\implies f'(0) = 4e^0 = 4(1) = 4.$$"
+    },
+    {
+      "id": "b8-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = 3^x$ adalah...",
+      "options": [
+        "$x \\cdot 3^{x-1}$",
+        "$3^x$",
+        "$3^x \\ln 3$",
+        "$\\dfrac{3^x}{\\ln 3}$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Gunakan rumus eksponen basis umum: $\\frac{d}{dx}(a^x) = a^x \\ln a$ dengan $a = 3$."
+      ],
+      "explanation": "Dengan $a = 3$, diperoleh $f'(x) = 3^x \\ln 3$."
+    },
+    {
+      "id": "b8-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\ln(5x + 2)$ ($5x + 2 > 0$) adalah...",
+      "options": [
+        "$\\dfrac{1}{5x + 2}$",
+        "$\\dfrac{5}{5x + 2}$",
+        "$\\dfrac{5x + 2}{5}$",
+        "$\\dfrac{5}{x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Gunakan rumus $(\\ln u)' = \\frac{u'}{u}$ dengan $u = 5x + 2$."
+      ],
+      "explanation": "Dengan $u = 5x + 2 \\Rightarrow u' = 5$: $$f'(x) = \\frac{u'}{u} = \\frac{5}{5x + 2}.$$"
+    },
+    {
+      "id": "b8-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = 6\\ln(x) + 2x$ ($x > 0$). Hitunglah nilai $f'(3)$.",
+      "acceptedAnswers": ["4"],
+      "displayAnswer": "$4$",
+      "placeholder": "Tulis angka hasil f'(3)",
+      "hints": [
+        "Turunkan suku demi suku: $f'(x) = \\frac{6}{x} + 2$.",
+        "Substitusikan $x = 3$."
+      ],
+      "explanation": "$$f'(x) = \\frac{6}{x} + 2 \\implies f'(3) = \\frac{6}{3} + 2 = 2 + 2 = 4.$$"
+    },
+    {
+      "id": "b8-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = x \\cdot e^x$ adalah...",
+      "options": [
+        "$e^x$",
+        "$x e^x$",
+        "$(x + 1)e^x$",
+        "$(x - 1)e^x$"
+      ],
+      "answerIndex": 2,
+      "hints": [
+        "Gunakan aturan hasil kali dengan $u = x$ ($u' = 1$) dan $v = e^x$ ($v' = e^x$).",
+        "Faktorkan $e^x$ dari $e^x + x e^x$."
+      ],
+      "explanation": "$$f'(x) = 1 \\cdot e^x + x \\cdot e^x = (x + 1)e^x.$$"
+    },
+    {
+      "id": "b8-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = e^{x^2 + 3x}$ adalah...",
+      "options": [
+        "$e^{2x + 3}$",
+        "$(2x + 3)e^{x^2 + 3x}$",
+        "$(x^2 + 3x)e^{x^2 + 3x - 1}$",
+        "$2x e^{x^2 + 3x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Ambil pangkatnya $u = x^2 + 3x \\Rightarrow u' = 2x + 3$.",
+        "Terapkan $(e^u)' = u' \\cdot e^u$."
+      ],
+      "explanation": "$$f'(x) = e^{x^2 + 3x} \\cdot (2x + 3) = (2x + 3)e^{x^2 + 3x}.$$"
+    },
+    {
+      "id": "b8-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Turunan pertama dari $f(x) = \\ln(x^3 + 1)$ ($x > -1$) adalah...",
+      "options": [
+        "$\\dfrac{1}{x^3 + 1}$",
+        "$\\dfrac{3x^2}{x^3 + 1}$",
+        "$\\dfrac{3x^2}{x^3}$",
+        "$3x^2 \\ln(x^3 + 1)$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Gunakan $(\\ln u)' = \\frac{u'}{u}$ dengan $u = x^3 + 1$ dan $u' = 3x^2$."
+      ],
+      "explanation": "$$f'(x) = \\frac{(x^3 + 1)'}{x^3 + 1} = \\frac{3x^2}{x^3 + 1}.$$"
+    },
+    {
+      "id": "b8-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui $f(x) = x^2 \\ln(x) + 3e^{x - 1}$ ($x > 0$). Hitunglah nilai $f'(1)$.",
+      "acceptedAnswers": ["4"],
+      "displayAnswer": "$4$",
+      "placeholder": "Tulis angka hasil f'(1)",
+      "hints": [
+        "Untuk $x^2 \\ln(x)$ pakai aturan hasil kali: $2x \\ln(x) + x^2 \\cdot \\frac{1}{x} = 2x \\ln(x) + x$.",
+        "Tambahkan turunan $3e^{x-1}$ yaitu $3e^{x-1}$, lalu masukkan $x = 1$ (ingat $\\ln 1 = 0$ dan $e^0 = 1$)."
+      ],
+      "explanation": "$$f'(x) = 2x\\ln(x) + x + 3e^{x - 1}.$$ Substitusi $x = 1$: $$f'(1) = 2(1)(0) + 1 + 3e^0 = 0 + 1 + 3 = 4.$$"
+    }
+  ]
+}

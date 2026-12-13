@@ -1,0 +1,169 @@
+{
+  "chapterId": 10,
+  "chapterTitle": "Bab 10: Turunan Implisit",
+  "questions": [
+    {
+      "id": "b10-q1",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Pada diferensiasi implisit terhadap $x$, hasil dari $\\dfrac{d}{dx}(y^3)$ adalah...",
+      "options": [
+        "$3y^2$",
+        "$3y^2 \\dfrac{dy}{dx}$",
+        "$y^3 \\dfrac{dy}{dx}$",
+        "$3x^2 \\dfrac{dy}{dx}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Karena $y$ adalah fungsi dari $x$, gunakan aturan rantai: turunkan terhadap $y$ lalu kalikan $\\frac{dy}{dx}$."
+      ],
+      "explanation": "Menurut aturan rantai, $\\frac{d}{dx}(y^3) = 3y^2 \\frac{dy}{dx}$."
+    },
+    {
+      "id": "b10-q2",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Diketahui persamaan lingkaran $x^2 + y^2 = 16$. Hasil $\\dfrac{dy}{dx}$ adalah...",
+      "options": [
+        "$\\dfrac{x}{y}$",
+        "$-\\dfrac{x}{y}$",
+        "$-\\dfrac{y}{x}$",
+        "$\\dfrac{16 - 2x}{2y}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan kedua ruas terhadap $x$: $2x + 2y\\frac{dy}{dx} = 0$ (turunan $16$ adalah $0$)."
+      ],
+      "explanation": "$$2x + 2y\\frac{dy}{dx} = 0 \\implies 2y\\frac{dy}{dx} = -2x \\implies \\frac{dy}{dx} = -\\frac{x}{y}.$$"
+    },
+    {
+      "id": "b10-q3",
+      "difficulty": "mudah",
+      "type": "short",
+      "prompt": "Pada kurva $x^2 + y^2 = 25$, hitunglah nilai $\\dfrac{dy}{dx}$ di titik $(4, -3)$. <em>(Tulis sebagai pecahan, mis. 4/3)</em>",
+      "acceptedAnswers": ["4/3"],
+      "displayAnswer": "$\\dfrac{4}{3}$",
+      "placeholder": "Contoh: 4/3",
+      "hints": [
+        "Dari $2x + 2y\\frac{dy}{dx} = 0$, diperoleh $\\frac{dy}{dx} = -\\frac{x}{y}$.",
+        "Substitusikan $x = 4$ dan $y = -3$ dengan teliti pada tanda minus ganda."
+      ],
+      "explanation": "$$\\frac{dy}{dx} = -\\frac{x}{y} = -\\frac{4}{-3} = \\frac{4}{3}.$$"
+    },
+    {
+      "id": "b10-q4",
+      "difficulty": "mudah",
+      "type": "mcq",
+      "prompt": "Pada diferensiasi implisit terhadap $x$, hasil dari $\\dfrac{d}{dx}(xy)$ menggunakan aturan hasil kali adalah...",
+      "options": [
+        "$\\dfrac{dy}{dx}$",
+        "$y + x\\dfrac{dy}{dx}$",
+        "$x + y\\dfrac{dy}{dx}$",
+        "$y\\dfrac{dy}{dx}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Ambil $u = x$ ($u' = 1$) dan $v = y$ ($v' = \\frac{dy}{dx}$), lalu masukkan ke $u'v + uv'$."
+      ],
+      "explanation": "$$\\frac{d}{dx}(xy) = (1)(y) + (x)\\frac{dy}{dx} = y + x\\frac{dy}{dx}.$$"
+    },
+    {
+      "id": "b10-q5",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Diketahui $2x^2 - y^2 = 7$. Maka $\\dfrac{dy}{dx}$ adalah...",
+      "options": [
+        "$-\\dfrac{2x}{y}$",
+        "$\\dfrac{2x}{y}$",
+        "$\\dfrac{4x}{y}$",
+        "$\\dfrac{y}{2x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan kedua ruas: $4x - 2y\\frac{dy}{dx} = 0$.",
+        "Pindahkan $2y\\frac{dy}{dx}$ ke kanan, lalu bagi kedua ruas dengan $2y$."
+      ],
+      "explanation": "$$4x - 2y\\frac{dy}{dx} = 0 \\implies 2y\\frac{dy}{dx} = 4x \\implies \\frac{dy}{dx} = \\frac{4x}{2y} = \\frac{2x}{y}.$$"
+    },
+    {
+      "id": "b10-q6",
+      "difficulty": "sedang",
+      "type": "short",
+      "prompt": "Diketahui kurva $x^3 + y^2 = 12$. Hitunglah nilai $\\dfrac{dy}{dx}$ di titik $(2, 2)$.",
+      "acceptedAnswers": ["-3"],
+      "displayAnswer": "$-3$",
+      "placeholder": "Tulis angka hasil dy/dx",
+      "hints": [
+        "Turunkan kedua ruas: $3x^2 + 2y\\frac{dy}{dx} = 0$.",
+        "Substitusikan $x = 2$ dan $y = 2$: $3(4) + 2(2)\\frac{dy}{dx} = 0 \\Rightarrow 12 + 4\\frac{dy}{dx} = 0$."
+      ],
+      "explanation": "$$3x^2 + 2y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = -\\frac{3x^2}{2y}.$$ Di $(2, 2)$: $$\\frac{dy}{dx} = -\\frac{3(2)^2}{2(2)} = -\\frac{12}{4} = -3.$$"
+    },
+    {
+      "id": "b10-q7",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Diketahui $xy = 12$ ($x \\neq 0$). Dengan turunan implisit, nilai $\\dfrac{dy}{dx}$ adalah...",
+      "options": [
+        "$\\dfrac{y}{x}$",
+        "$-\\dfrac{y}{x}$",
+        "$-\\dfrac{x}{y}$",
+        "$\\dfrac{12}{x}$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan $xy = 12$ menjadi $y + x\\frac{dy}{dx} = 0$."
+      ],
+      "explanation": "$$y + x\\frac{dy}{dx} = 0 \\implies x\\frac{dy}{dx} = -y \\implies \\frac{dy}{dx} = -\\frac{y}{x}.$$"
+    },
+    {
+      "id": "b10-q8",
+      "difficulty": "sedang",
+      "type": "mcq",
+      "prompt": "Diketahui $x^2 + 2xy + y^3 = 5$. Hasil $\\dfrac{dy}{dx}$ adalah...",
+      "options": [
+        "$-\\dfrac{2x + 2y}{2x + 3y^2}$",
+        "$\\dfrac{2x + 2y}{2x + 3y^2}$",
+        "$-\\dfrac{2x + y}{2x + 3y^2}$",
+        "$-\\dfrac{2x}{2x + 3y^2}$"
+      ],
+      "answerIndex": 0,
+      "hints": [
+        "Turunkan $2xy$ memakai aturan hasil kali: $2y + 2x\\frac{dy}{dx}$.",
+        "Kelompokkan semua suku yang memuat $\\frac{dy}{dx}$: $(2x + 3y^2)\\frac{dy}{dx} = -(2x + 2y)$."
+      ],
+      "explanation": "$$2x + 2y + 2x\\frac{dy}{dx} + 3y^2\\frac{dy}{dx} = 0 \\implies (2x + 3y^2)\\frac{dy}{dx} = -(2x + 2y) \\implies \\frac{dy}{dx} = -\\frac{2x + 2y}{2x + 3y^2}.$$"
+    },
+    {
+      "id": "b10-q9",
+      "difficulty": "sulit",
+      "type": "mcq",
+      "prompt": "Diketahui $\\sin(y) + x^2 = 4$. Maka $\\dfrac{dy}{dx}$ adalah...",
+      "options": [
+        "$\\dfrac{2x}{\\cos y}$",
+        "$-\\dfrac{2x}{\\cos y}$",
+        "$-\\dfrac{2x}{\\sin y}$",
+        "$-2x\\cos y$"
+      ],
+      "answerIndex": 1,
+      "hints": [
+        "Turunkan $\\sin(y)$ terhadap $x$ menjadi $\\cos(y)\\frac{dy}{dx}$, dan turunkan $x^2$ menjadi $2x$."
+      ],
+      "explanation": "$$\\cos(y)\\frac{dy}{dx} + 2x = 0 \\implies \\frac{dy}{dx} = -\\frac{2x}{\\cos y}.$$"
+    },
+    {
+      "id": "b10-q10",
+      "difficulty": "sulit",
+      "type": "short",
+      "prompt": "Diketahui kurva $x^2y + y^2 = 6$. Hitunglah nilai $\\dfrac{dy}{dx}$ di titik $(1, 2)$. <em>(Boleh ditulis pecahan -4/5 atau desimal -0.8)</em>",
+      "acceptedAnswers": ["-4/5", "-0.8"],
+      "displayAnswer": "$-\\dfrac{4}{5} = -0{,}8$",
+      "placeholder": "Contoh: -4/5 atau -0.8",
+      "hints": [
+        "Turunkan $x^2y$ dengan aturan hasil kali: $2xy + x^2\\frac{dy}{dx}$.",
+        "Diperoleh $2xy + (x^2 + 2y)\\frac{dy}{dx} = 0$, lalu masukkan $x = 1$ dan $y = 2$."
+      ],
+      "explanation": "$$2xy + x^2\\frac{dy}{dx} + 2y\\frac{dy}{dx} = 0 \\implies \\frac{dy}{dx} = \\frac{-2xy}{x^2 + 2y}.$$ Di titik $(1, 2)$: $$\\frac{dy}{dx} = \\frac{-2(1)(2)}{1^2 + 2(2)} = -\\frac{4}{5} = -0{,}8.$$"
+    }
+  ]
+}
